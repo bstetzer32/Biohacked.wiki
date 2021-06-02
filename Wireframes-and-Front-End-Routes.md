@@ -22,3 +22,20 @@
 ### Exercise Page
 
 ![Exercise Page](https://raw.githubusercontent.com/bstetzer32/Biohacked/main/images/exercise_page.jpeg)
+
+## Frontend Routes
+
+### Splash Page
+```GET /```
+
+### List of Routines Page
+```GET /routines```
+
+### Routine Page
+```GET /routines/:id```
+
+### Workout Page
+```GET /workouts/:id/```
+
+### Exercise Page
+```GET /exercises/id
