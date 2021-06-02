@@ -31,63 +31,73 @@
 
 - Logs out a user
 
-## Systems
+## Routines
 
-```GET /api/systems/```
+```POST /api/routines/```
 
-- Returns the information for all systems
+- Sumbits a questionaire to create a workout routine
 
-```POST /api/systems/```
+```GET /api/routines/:id```
 
-- Creates a new system
+- Loads a routine for a user
 
-```GET /api/systems/:id```
+```DELETE /api/routines/:id```
 
-- Returns the information for one system
+- Deletes a routine
 
-```DELETE /api/systems/:id```
+```GET /api/routines/:id/results```
 
-- Deletes a system
+- Loads all results for routine
 
-## Characters
+```PUT /api/routines/:id/results/:id```
 
-```GET /api/characters/```
+- Update result for routine
 
-- Returns the information for all characters
-```POST /api/characters/```
+```POST /api/routines/:id```
 
-- Creates a new character
-```GET /api/characters/:id```
+- Records routine results
 
-- Returns the information for one character
-```PUT /api/characters/:id```
+## Workouts
 
-- Edits the information for one character
+```PUT /api/workouts/:id```
 
-```DELETE /api/characters/:id```
+- Update workout
 
-- Deletes a character
+```DELETE /api/workouts/:id```
 
-```POST /api/characters/:id/comments/```
+- Deletes a workout
 
-- Creates a new comment for a specific character
+```GET /api/workouts/:id/results```
 
-## Comments
+- Loads all results for workout
 
-```PUT /api/comments/:id```
+```PUT /api/workouts/:id/results/:id```
 
-- Edits a comment
+- Update result for workout
 
-```DELETE /api/comments/:id```
+```POST /api/workouts/:id```
 
-- Deletes a comment
+- Records workout results
 
-## Images
+## Exercises
 
-```POST /api/images/```
+```GET /api/exercises/:id```
 
-- Creates a new image
+- Proxy exrx.net api query to load info relating to exercise
 
-```DELETE /api/images/:id```
+```GET /api/exercises/:id/results```
 
-- Deletes an image
+- Loads all results for exercise
+
+```PUT /api/exercises/:id/results/:id```
+
+- Update result for exercise
+
+```POST /api/exercises/:id```
+
+- Records exercise results
+
+```DELETE /api/exercises/:id```
+
+- Deletes an exercise
+
