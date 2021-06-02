@@ -15,7 +15,7 @@
 - All users can view an example of a comment section
 ## 5. Intelligent Workout Progression
 - Logged in users can create an updated routine from a completed or partially completed routine.
-- Sets, reps, and tempo will be updated from the results of the previous routine.
+- Max weight will be updated from the results of the previous routine.
 ## 5. Routine Builder
 - Logged in users can build their own routines and workouts.
 ## 6. Production README
