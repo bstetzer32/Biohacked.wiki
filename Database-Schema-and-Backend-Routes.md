@@ -1,5 +1,5 @@
 ## Database Schema
-
+![Database Schema](https://raw.githubusercontent.com/bstetzer32/Biohacked/main/images/database_schema.jpg)
 ## Backend Routes
 ### Users
 ```GET /api/users/```
