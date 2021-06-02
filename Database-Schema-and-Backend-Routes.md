@@ -1,3 +1,5 @@
+## Database Schema
+
 ## Backend Routes
 ### Users
 ```GET /api/users/```
