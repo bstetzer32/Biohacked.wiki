@@ -2,8 +2,8 @@
 - Users can sign up, log in, and log out.
 - Users can use a demo login to try the site.
 - Users can't use certain features without logging in (like posting characters and commenting on them).
-- Logged in users are directed to their profile page which displays their characters.
-- Logged out users are directed to a page displaying several recent character posts.
+- Logged in users are directed to their profile page which displays their workouts.
+- Logged out users are directed to a n about/login page.
 ## 2. Hosting on Heroku
 ## 3. Custom Fitness Routine
 - Logged in users can view a list of their routines and workouts within those routines.
